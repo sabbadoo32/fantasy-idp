@@ -1,7 +1,7 @@
 {
   "season": 2026,
-  "through_week": 12,
-  "generated": "2026-12-02 10:33",
+  "through_week": 13,
+  "generated": "2026-12-08 23:24",
   "positions": [
     "QB",
     "RB",
@@ -16,79 +16,79 @@
     {
       "team": "ARI",
       "allowed": {
-        "QB": 259.3,
-        "RB": 261.3,
-        "WR": 266.6,
-        "TE": 87.3,
-        "K": 81.3,
-        "IDP-DL": 242.9,
-        "IDP-LB": 418.1,
-        "IDP-DB": 496.2
+        "QB": 247.3,
+        "RB": 264.8,
+        "WR": 271.2,
+        "TE": 85.2,
+        "K": 77.6,
+        "IDP-DL": 246.0,
+        "IDP-LB": 434.4,
+        "IDP-DB": 499.2
       },
       "rank": {
-        "QB": 7,
-        "RB": 6,
-        "WR": 24,
-        "TE": 14,
-        "K": 17,
-        "IDP-DL": 18,
-        "IDP-LB": 11,
-        "IDP-DB": 10
+        "QB": 15,
+        "RB": 5,
+        "WR": 22,
+        "TE": 15,
+        "K": 19,
+        "IDP-DL": 17,
+        "IDP-LB": 3,
+        "IDP-DB": 9
       },
       "levels": {
-        "rb_ground": 170.2,
-        "rb_air": 45.1
+        "rb_ground": 172.2,
+        "rb_air": 44.4
       },
       "returns": {
-        "kr_yds": 80.8,
-        "kr_ret": 3.2,
-        "pr_yds": 15.3,
-        "ret_yds": 96.1,
-        "kr_rank": 29,
-        "ret_rank": 30
+        "kr_yds": 88.6,
+        "kr_ret": 3.5,
+        "pr_yds": 15.2,
+        "ret_yds": 103.8,
+        "kr_rank": 27,
+        "ret_rank": 28
       },
       "dst_against": {
-        "pts": 271.6,
-        "rank": 17
+        "pts": 282.1,
+        "rank": 11
       }
     },
     {
       "team": "ATL",
       "allowed": {
-        "QB": 260.6,
-        "RB": 244.8,
-        "WR": 323.6,
-        "TE": 73.6,
-        "K": 58.5,
-        "IDP-DL": 205.0,
-        "IDP-LB": 439.5,
-        "IDP-DB": 475.1
+        "QB": 262.7,
+        "RB": 248.8,
+        "WR": 318.8,
+        "TE": 71.8,
+        "K": 59.4,
+        "IDP-DL": 197.9,
+        "IDP-LB": 436.6,
+        "IDP-DB": 479.5
       },
       "rank": {
-        "QB": 6,
-        "RB": 10,
+        "QB": 7,
+        "RB": 9,
         "WR": 6,
         "TE": 23,
-        "K": 28,
-        "IDP-DL": 29,
+        "K": 26,
+        "IDP-DL": 30,
         "IDP-LB": 2,
-        "IDP-DB": 18
+        "IDP-DB": 17
       },
       "levels": {
-        "rb_ground": 164.1,
-        "rb_air": 50.3
+        "rb_ground": 163.0,
+        "rb_air": 55.8
       },
       "returns": {
-        "kr_yds": 109.0,
-        "kr_ret": 4.0,
-        "pr_yds": 14.6,
-        "ret_yds": 123.6,
-        "kr_rank": 15,
-        "ret_rank": 14
+        "kr_yds": 104.2,
+        "kr_ret": 3.8,
+        "pr_yds": 15.1,
+        "ret_yds": 119.3,
+        "kr_rank": 17,
+        "ret_rank": 18
       },
       "dst_against": {
-        "pts": 298.5,
-        "rank": 8
+        "pts": 292.9,
+        "rank": 9
       }
     },
     {
@@ -106,12 +106,12 @@
       "rank": {
         "QB": 5,
         "RB": 26,
-        "WR": 10,
-        "TE": 17,
-        "K": 3,
-        "IDP-DL": 6,
-        "IDP-LB": 22,
-        "IDP-DB": 27
+        "WR": 9,
+        "TE": 19,
+        "K": 2,
+        "IDP-DL": 4,
+        "IDP-LB": 23,
+        "IDP-DB": 29
       },
       "levels": {
         "rb_ground": 142.9,
@@ -122,402 +122,402 @@
         "kr_ret": 3.7,
         "pr_yds": 20.1,
         "ret_yds": 119.8,
-        "kr_rank": 21,
-        "ret_rank": 18
+        "kr_rank": 23,
+        "ret_rank": 17
       },
       "dst_against": {
         "pts": 264.0,
-        "rank": 21
+        "rank": 18
       }
     },
     {
       "team": "BUF",
       "allowed": {
-        "QB": 219.2,
-        "RB": 257.3,
-        "WR": 278.5,
-        "TE": 92.1,
-        "K": 70.8,
-        "IDP-DL": 202.3,
-        "IDP-LB": 432.8,
-        "IDP-DB": 489.6
+        "QB": 227.9,
+        "RB": 259.7,
+        "WR": 270.9,
+        "TE": 96.1,
+        "K": 79.4,
+        "IDP-DL": 193.8,
+        "IDP-LB": 433.4,
+        "IDP-DB": 485.0
       },
       "rank": {
-        "QB": 26,
+        "QB": 22,
         "RB": 7,
-        "WR": 19,
-        "TE": 7,
-        "K": 22,
+        "WR": 23,
+        "TE": 4,
+        "K": 18,
         "IDP-DL": 31,
         "IDP-LB": 4,
-        "IDP-DB": 12
+        "IDP-DB": 13
       },
       "levels": {
-        "rb_ground": 122.8,
-        "rb_air": 55.0
+        "rb_ground": 125.6,
+        "rb_air": 52.8
       },
       "returns": {
-        "kr_yds": 151.6,
-        "kr_ret": 5.7,
-        "pr_yds": 5.2,
-        "ret_yds": 156.8,
+        "kr_yds": 147.5,
+        "kr_ret": 5.5,
+        "pr_yds": 6.8,
+        "ret_yds": 154.3,
         "kr_rank": 1,
-        "ret_rank": 2
+        "ret_rank": 1
       },
       "dst_against": {
-        "pts": 278.7,
-        "rank": 13
+        "pts": 275.5,
+        "rank": 12
       }
     },
     {
       "team": "CAR",
       "allowed": {
-        "QB": 235.1,
-        "RB": 250.3,
-        "WR": 291.7,
-        "TE": 79.7,
-        "K": 59.0,
-        "IDP-DL": 285.1,
-        "IDP-LB": 389.4,
-        "IDP-DB": 499.4
+        "QB": 247.8,
+        "RB": 248.8,
+        "WR": 306.8,
+        "TE": 80.4,
+        "K": 64.8,
+        "IDP-DL": 277.2,
+        "IDP-LB": 386.5,
+        "IDP-DB": 483.6
       },
       "rank": {
-        "QB": 18,
+        "QB": 14,
         "RB": 9,
-        "WR": 16,
-        "TE": 18,
-        "K": 27,
-        "IDP-DL": 5,
-        "IDP-LB": 20,
-        "IDP-DB": 9
+        "WR": 10,
+        "TE": 17,
+        "K": 25,
+        "IDP-DL": 7,
+        "IDP-LB": 19,
+        "IDP-DB": 14
       },
       "levels": {
-        "rb_ground": 169.0,
-        "rb_air": 45.9
+        "rb_ground": 169.2,
+        "rb_air": 47.1
       },
       "returns": {
-        "kr_yds": 113.7,
-        "kr_ret": 4.9,
-        "pr_yds": 11.5,
-        "ret_yds": 125.2,
-        "kr_rank": 11,
-        "ret_rank": 13
+        "kr_yds": 109.9,
+        "kr_ret": 4.8,
+        "pr_yds": 10.6,
+        "ret_yds": 120.5,
+        "kr_rank": 14,
+        "ret_rank": 16
       },
       "dst_against": {
-        "pts": 295.5,
-        "rank": 9
+        "pts": 288.0,
+        "rank": 10
       }
     },
     {
       "team": "CHI",
       "allowed": {
-        "QB": 243.2,
-        "RB": 227.9,
-        "WR": 275.3,
-        "TE": 74.7,
-        "K": 60.0,
-        "IDP-DL": 274.5,
-        "IDP-LB": 421.1,
-        "IDP-DB": 555.9
+        "QB": 233.8,
+        "RB": 221.9,
+        "WR": 264.3,
+        "TE": 71.6,
+        "K": 58.0,
+        "IDP-DL": 267.1,
+        "IDP-LB": 409.8,
+        "IDP-DB": 543.2
       },
       "rank": {
-        "QB": 16,
-        "RB": 19,
-        "WR": 20,
-        "TE": 22,
-        "K": 26,
-        "IDP-DL": 9,
-        "IDP-LB": 8,
+        "QB": 19,
+        "RB": 22,
+        "WR": 24,
+        "TE": 24,
+        "K": 27,
+        "IDP-DL": 10,
+        "IDP-LB": 12,
         "IDP-DB": 3
       },
       "levels": {
-        "rb_ground": 130.9,
-        "rb_air": 48.0
+        "rb_ground": 128.5,
+        "rb_air": 46.6
       },
       "returns": {
-        "kr_yds": 104.9,
-        "kr_ret": 4.5,
-        "pr_yds": 8.5,
-        "ret_yds": 113.4,
-        "kr_rank": 17,
+        "kr_yds": 103.3,
+        "kr_ret": 4.4,
+        "pr_yds": 9.4,
+        "ret_yds": 112.7,
+        "kr_rank": 19,
         "ret_rank": 22
       },
       "dst_against": {
-        "pts": 279.2,
-        "rank": 12
+        "pts": 269.3,
+        "rank": 17
       }
     },
     {
       "team": "CIN",
       "allowed": {
-        "QB": 258.0,
-        "RB": 221.8,
-        "WR": 306.3,
-        "TE": 104.1,
-        "K": 88.5,
-        "IDP-DL": 231.4,
-        "IDP-LB": 345.5,
-        "IDP-DB": 480.8
+        "QB": 260.8,
+        "RB": 221.0,
+        "WR": 295.2,
+        "TE": 104.7,
+        "K": 86.8,
+        "IDP-DL": 235.0,
+        "IDP-LB": 348.8,
+        "IDP-DB": 495.1
       },
       "rank": {
         "QB": 8,
-        "RB": 22,
-        "WR": 11,
+        "RB": 23,
+        "WR": 15,
         "TE": 3,
         "K": 12,
-        "IDP-DL": 23,
-        "IDP-LB": 30,
-        "IDP-DB": 15
+        "IDP-DL": 21,
+        "IDP-LB": 29,
+        "IDP-DB": 11
       },
       "levels": {
-        "rb_ground": 133.1,
-        "rb_air": 43.9
+        "rb_ground": 133.8,
+        "rb_air": 43.7
       },
       "returns": {
-        "kr_yds": 133.6,
-        "kr_ret": 5.3,
+        "kr_yds": 125.0,
+        "kr_ret": 4.9,
         "pr_yds": 10.3,
-        "ret_yds": 143.9,
-        "kr_rank": 3,
-        "ret_rank": 5
+        "ret_yds": 135.3,
+        "kr_rank": 4,
+        "ret_rank": 9
       },
       "dst_against": {
-        "pts": 254.7,
-        "rank": 25
+        "pts": 259.8,
+        "rank": 22
       }
     },
     {
       "team": "CLE",
       "allowed": {
-        "QB": 221.5,
-        "RB": 238.2,
-        "WR": 273.5,
-        "TE": 83.4,
-        "K": 90.8,
-        "IDP-DL": 310.5,
-        "IDP-LB": 416.5,
-        "IDP-DB": 463.9
+        "QB": 227.9,
+        "RB": 228.2,
+        "WR": 291.1,
+        "TE": 80.3,
+        "K": 85.2,
+        "IDP-DL": 313.8,
+        "IDP-LB": 400.2,
+        "IDP-DB": 450.7
       },
       "rank": {
-        "QB": 24,
-        "RB": 14,
-        "WR": 21,
-        "TE": 15,
-        "K": 9,
+        "QB": 22,
+        "RB": 19,
+        "WR": 17,
+        "TE": 18,
+        "K": 15,
         "IDP-DL": 1,
-        "IDP-LB": 12,
-        "IDP-DB": 23
+        "IDP-LB": 15,
+        "IDP-DB": 24
       },
       "levels": {
-        "rb_ground": 162.7,
-        "rb_air": 31.5
+        "rb_ground": 157.8,
+        "rb_air": 33.2
       },
       "returns": {
-        "kr_yds": 98.0,
-        "kr_ret": 3.7,
-        "pr_yds": 23.4,
-        "ret_yds": 121.4,
+        "kr_yds": 99.3,
+        "kr_ret": 3.8,
+        "pr_yds": 22.2,
+        "ret_yds": 121.5,
         "kr_rank": 24,
-        "ret_rank": 16
+        "ret_rank": 14
       },
       "dst_against": {
-        "pts": 322.6,
-        "rank": 3
+        "pts": 315.4,
+        "rank": 4
       }
     },
     {
       "team": "DAL",
       "allowed": {
-        "QB": 293.9,
-        "RB": 221.7,
-        "WR": 347.2,
-        "TE": 76.8,
-        "K": 85.6,
-        "IDP-DL": 237.6,
-        "IDP-LB": 360.9,
-        "IDP-DB": 521.8
+        "QB": 282.5,
+        "RB": 235.8,
+        "WR": 333.6,
+        "TE": 76.1,
+        "K": 87.4,
+        "IDP-DL": 238.5,
+        "IDP-LB": 373.0,
+        "IDP-DB": 517.7
       },
       "rank": {
         "QB": 2,
-        "RB": 23,
-        "WR": 2,
-        "TE": 19,
-        "K": 15,
+        "RB": 16,
+        "WR": 4,
+        "TE": 20,
+        "K": 11,
         "IDP-DL": 20,
-        "IDP-LB": 25,
+        "IDP-LB": 21,
         "IDP-DB": 5
       },
       "levels": {
-        "rb_ground": 162.5,
-        "rb_air": 48.9
+        "rb_ground": 172.8,
+        "rb_air": 49.1
       },
       "returns": {
-        "kr_yds": 103.2,
-        "kr_ret": 5.0,
-        "pr_yds": 10.7,
-        "ret_yds": 113.9,
-        "kr_rank": 20,
-        "ret_rank": 21
+        "kr_yds": 102.7,
+        "kr_ret": 4.8,
+        "pr_yds": 10.8,
+        "ret_yds": 113.5,
+        "kr_rank": 21,
+        "ret_rank": 20
       },
       "dst_against": {
-        "pts": 214.8,
-        "rank": 31
+        "pts": 225.6,
+        "rank": 29
       }
     },
     {
       "team": "DEN",
       "allowed": {
-        "QB": 248.5,
-        "RB": 270.2,
-        "WR": 261.5,
-        "TE": 99.5,
-        "K": 67.1,
-        "IDP-DL": 194.1,
-        "IDP-LB": 356.0,
-        "IDP-DB": 428.8
+        "QB": 242.6,
+        "RB": 262.7,
+        "WR": 262.5,
+        "TE": 93.8,
+        "K": 65.2,
+        "IDP-DL": 193.8,
+        "IDP-LB": 366.8,
+        "IDP-DB": 427.7
       },
       "rank": {
-        "QB": 14,
-        "RB": 3,
-        "WR": 26,
-        "TE": 4,
-        "K": 24,
-        "IDP-DL": 32,
-        "IDP-LB": 28,
-        "IDP-DB": 29
+        "QB": 16,
+        "RB": 6,
+        "WR": 25,
+        "TE": 6,
+        "K": 23,
+        "IDP-DL": 31,
+        "IDP-LB": 22,
+        "IDP-DB": 31
       },
       "levels": {
-        "rb_ground": 153.5,
-        "rb_air": 60.3
+        "rb_ground": 147.2,
+        "rb_air": 56.3
       },
       "returns": {
-        "kr_yds": 104.6,
-        "kr_ret": 4.2,
-        "pr_yds": 16.9,
-        "ret_yds": 121.5,
-        "kr_rank": 18,
-        "ret_rank": 15
+        "kr_yds": 111.5,
+        "kr_ret": 4.5,
+        "pr_yds": 15.5,
+        "ret_yds": 127.0,
+        "kr_rank": 13,
+        "ret_rank": 12
       },
       "dst_against": {
-        "pts": 211.5,
+        "pts": 214.4,
         "rank": 32
       }
     },
     {
       "team": "DET",
       "allowed": {
-        "QB": 282.9,
-        "RB": 205.8,
-        "WR": 307.5,
-        "TE": 108.9,
-        "K": 40.1,
-        "IDP-DL": 213.6,
-        "IDP-LB": 429.1,
-        "IDP-DB": 472.3
+        "QB": 276.0,
+        "RB": 211.3,
+        "WR": 299.2,
+        "TE": 106.0,
+        "K": 40.6,
+        "IDP-DL": 227.2,
+        "IDP-LB": 411.2,
+        "IDP-DB": 479.6
       },
       "rank": {
         "QB": 3,
-        "RB": 29,
-        "WR": 9,
+        "RB": 28,
+        "WR": 14,
         "TE": 2,
         "K": 32,
-        "IDP-DL": 27,
-        "IDP-LB": 5,
-        "IDP-DB": 19
+        "IDP-DL": 23,
+        "IDP-LB": 11,
+        "IDP-DB": 16
       },
       "levels": {
-        "rb_ground": 120.6,
-        "rb_air": 57.4
+        "rb_ground": 113.8,
+        "rb_air": 61.2
       },
       "returns": {
-        "kr_yds": 98.9,
-        "kr_ret": 4.1,
-        "pr_yds": 6.9,
-        "ret_yds": 105.8,
-        "kr_rank": 23,
-        "ret_rank": 25
+        "kr_yds": 100.2,
+        "kr_ret": 4.2,
+        "pr_yds": 6.7,
+        "ret_yds": 106.9,
+        "kr_rank": 22,
+        "ret_rank": 26
       },
       "dst_against": {
-        "pts": 216.5,
-        "rank": 30
+        "pts": 217.8,
+        "rank": 31
       }
     },
     {
       "team": "GB",
       "allowed": {
-        "QB": 195.0,
-        "RB": 278.9,
-        "WR": 295.1,
-        "TE": 67.6,
-        "K": 57.3,
-        "IDP-DL": 232.3,
-        "IDP-LB": 361.5,
-        "IDP-DB": 484.6
+        "QB": 189.2,
+        "RB": 283.9,
+        "WR": 294.5,
+        "TE": 65.6,
+        "K": 57.5,
+        "IDP-DL": 239.6,
+        "IDP-LB": 352.2,
+        "IDP-DB": 482.5
       },
       "rank": {
         "QB": 30,
         "RB": 1,
-        "WR": 14,
-        "TE": 27,
+        "WR": 16,
+        "TE": 30,
         "K": 30,
-        "IDP-DL": 22,
-        "IDP-LB": 24,
-        "IDP-DB": 13
+        "IDP-DL": 19,
+        "IDP-LB": 27,
+        "IDP-DB": 15
       },
       "levels": {
-        "rb_ground": 171.7,
-        "rb_air": 45.3
+        "rb_ground": 184.3,
+        "rb_air": 42.8
       },
       "returns": {
-        "kr_yds": 117.8,
-        "kr_ret": 4.5,
-        "pr_yds": 11.8,
-        "ret_yds": 129.6,
-        "kr_rank": 8,
-        "ret_rank": 12
+        "kr_yds": 124.2,
+        "kr_ret": 4.8,
+        "pr_yds": 11.6,
+        "ret_yds": 135.8,
+        "kr_rank": 5,
+        "ret_rank": 8
       },
       "dst_against": {
-        "pts": 293.3,
-        "rank": 10
+        "pts": 296.3,
+        "rank": 8
       }
     },
     {
       "team": "HOU",
       "allowed": {
-        "QB": 255.9,
-        "RB": 220.8,
-        "WR": 329.6,
-        "TE": 87.5,
-        "K": 90.3,
-        "IDP-DL": 237.3,
-        "IDP-LB": 395.3,
-        "IDP-DB": 466.9
+        "QB": 257.0,
+        "RB": 213.2,
+        "WR": 327.5,
+        "TE": 89.7,
+        "K": 88.4,
+        "IDP-DL": 225.8,
+        "IDP-LB": 393.2,
+        "IDP-DB": 464.4
       },
       "rank": {
         "QB": 10,
-        "RB": 24,
-        "WR": 4,
-        "TE": 13,
+        "RB": 25,
+        "WR": 5,
+        "TE": 10,
         "K": 10,
-        "IDP-DL": 21,
+        "IDP-DL": 24,
         "IDP-LB": 17,
-        "IDP-DB": 21
+        "IDP-DB": 20
       },
       "levels": {
-        "rb_ground": 136.0,
-        "rb_air": 38.6
+        "rb_ground": 133.2,
+        "rb_air": 37.6
       },
       "returns": {
-        "kr_yds": 127.7,
-        "kr_ret": 4.7,
-        "pr_yds": 18.5,
-        "ret_yds": 146.2,
-        "kr_rank": 5,
-        "ret_rank": 4
+        "kr_yds": 121.1,
+        "kr_ret": 4.5,
+        "pr_yds": 18.0,
+        "ret_yds": 139.1,
+        "kr_rank": 7,
+        "ret_rank": 5
       },
       "dst_against": {
-        "pts": 268.0,
-        "rank": 19
+        "pts": 258.1,
+        "rank": 24
       }
     },
     {
@@ -533,13 +533,13 @@
         "IDP-DB": 512.6
       },
       "rank": {
-        "QB": 13,
+        "QB": 12,
         "RB": 8,
         "WR": 8,
         "TE": 25,
-        "K": 8,
+        "K": 9,
         "IDP-DL": 3,
-        "IDP-LB": 27,
+        "IDP-LB": 24,
         "IDP-DB": 6
       },
       "levels": {
@@ -552,167 +552,167 @@
         "pr_yds": 25.4,
         "ret_yds": 138.4,
         "kr_rank": 12,
-        "ret_rank": 8
+        "ret_rank": 7
       },
       "dst_against": {
         "pts": 318.7,
-        "rank": 4
+        "rank": 3
       }
     },
     {
       "team": "JAX",
       "allowed": {
-        "QB": 237.1,
-        "RB": 202.8,
+        "QB": 238.4,
+        "RB": 199.9,
         "WR": 338.5,
-        "TE": 56.6,
-        "K": 84.6,
-        "IDP-DL": 247.0,
-        "IDP-LB": 315.5,
-        "IDP-DB": 481.5
+        "TE": 52.9,
+        "K": 85.3,
+        "IDP-DL": 248.1,
+        "IDP-LB": 311.2,
+        "IDP-DB": 502.7
       },
       "rank": {
         "QB": 17,
-        "RB": 31,
-        "WR": 3,
-        "TE": 31,
-        "K": 16,
+        "RB": 30,
+        "WR": 2,
+        "TE": 32,
+        "K": 14,
         "IDP-DL": 15,
         "IDP-LB": 32,
-        "IDP-DB": 14
+        "IDP-DB": 8
       },
       "levels": {
-        "rb_ground": 101.9,
-        "rb_air": 43.4
+        "rb_ground": 104.2,
+        "rb_air": 41.3
       },
       "returns": {
-        "kr_yds": 145.5,
-        "kr_ret": 5.4,
-        "pr_yds": 15.1,
-        "ret_yds": 160.6,
+        "kr_yds": 138.2,
+        "kr_ret": 5.2,
+        "pr_yds": 15.7,
+        "ret_yds": 153.9,
         "kr_rank": 2,
-        "ret_rank": 1
+        "ret_rank": 2
       },
       "dst_against": {
-        "pts": 255.9,
-        "rank": 24
+        "pts": 262.1,
+        "rank": 21
       }
     },
     {
       "team": "KC",
       "allowed": {
-        "QB": 207.7,
-        "RB": 242.1,
-        "WR": 239.9,
-        "TE": 91.9,
-        "K": 91.7,
-        "IDP-DL": 205.0,
-        "IDP-LB": 369.8,
-        "IDP-DB": 423.8
+        "QB": 203.5,
+        "RB": 236.2,
+        "WR": 229.5,
+        "TE": 93.5,
+        "K": 86.2,
+        "IDP-DL": 203.3,
+        "IDP-LB": 356.9,
+        "IDP-DB": 447.5
       },
       "rank": {
-        "QB": 28,
-        "RB": 13,
-        "WR": 30,
-        "TE": 8,
-        "K": 7,
+        "QB": 29,
+        "RB": 15,
+        "WR": 31,
+        "TE": 7,
+        "K": 13,
         "IDP-DL": 29,
-        "IDP-LB": 21,
-        "IDP-DB": 30
+        "IDP-LB": 26,
+        "IDP-DB": 27
       },
       "levels": {
-        "rb_ground": 123.6,
-        "rb_air": 47.8
+        "rb_ground": 127.0,
+        "rb_air": 44.4
       },
       "returns": {
-        "kr_yds": 131.1,
-        "kr_ret": 4.8,
-        "pr_yds": 22.0,
-        "ret_yds": 153.1,
-        "kr_rank": 4,
+        "kr_yds": 123.8,
+        "kr_ret": 4.6,
+        "pr_yds": 20.2,
+        "ret_yds": 144.0,
+        "kr_rank": 6,
         "ret_rank": 3
       },
       "dst_against": {
-        "pts": 240.4,
-        "rank": 27
+        "pts": 230.3,
+        "rank": 28
       }
     },
     {
       "team": "LAC",
       "allowed": {
-        "QB": 227.4,
-        "RB": 233.0,
-        "WR": 258.6,
-        "TE": 88.1,
-        "K": 79.8,
-        "IDP-DL": 249.5,
-        "IDP-LB": 479.9,
-        "IDP-DB": 567.8
+        "QB": 229.5,
+        "RB": 237.3,
+        "WR": 254.7,
+        "TE": 90.2,
+        "K": 81.9,
+        "IDP-DL": 235.0,
+        "IDP-LB": 474.9,
+        "IDP-DB": 560.9
       },
       "rank": {
-        "QB": 20,
-        "RB": 15,
+        "QB": 21,
+        "RB": 13,
         "WR": 27,
-        "TE": 12,
-        "K": 18,
-        "IDP-DL": 14,
+        "TE": 8,
+        "K": 17,
+        "IDP-DL": 21,
         "IDP-LB": 1,
         "IDP-DB": 2
       },
       "levels": {
-        "rb_ground": 166.8,
-        "rb_air": 35.3
+        "rb_ground": 163.8,
+        "rb_air": 36.7
       },
       "returns": {
-        "kr_yds": 82.0,
-        "kr_ret": 3.4,
-        "pr_yds": 14.2,
-        "ret_yds": 96.2,
-        "kr_rank": 27,
+        "kr_yds": 87.4,
+        "kr_ret": 3.5,
+        "pr_yds": 13.0,
+        "ret_yds": 100.4,
+        "kr_rank": 28,
         "ret_rank": 29
       },
       "dst_against": {
-        "pts": 348.0,
+        "pts": 342.5,
         "rank": 1
       }
     },
     {
       "team": "LAR",
       "allowed": {
-        "QB": 199.9,
-        "RB": 190.3,
-        "WR": 246.0,
-        "TE": 67.6,
-        "K": 102.9,
-        "IDP-DL": 212.3,
-        "IDP-LB": 423.3,
-        "IDP-DB": 523.9
+        "QB": 207.1,
+        "RB": 197.9,
+        "WR": 252.4,
+        "TE": 68.4,
+        "K": 104.7,
+        "IDP-DL": 225.4,
+        "IDP-LB": 417.2,
+        "IDP-DB": 497.8
       },
       "rank": {
-        "QB": 29,
+        "QB": 28,
         "RB": 32,
         "WR": 28,
-        "TE": 27,
-        "K": 5,
-        "IDP-DL": 28,
-        "IDP-LB": 7,
-        "IDP-DB": 4
+        "TE": 29,
+        "K": 3,
+        "IDP-DL": 25,
+        "IDP-LB": 9,
+        "IDP-DB": 10
       },
       "levels": {
-        "rb_ground": 103.2,
-        "rb_air": 54.3
+        "rb_ground": 103.3,
+        "rb_air": 57.5
       },
       "returns": {
-        "kr_yds": 81.8,
+        "kr_yds": 80.8,
         "kr_ret": 3.2,
-        "pr_yds": 17.8,
-        "ret_yds": 99.6,
-        "kr_rank": 28,
-        "ret_rank": 28
+        "pr_yds": 18.2,
+        "ret_yds": 99.0,
+        "kr_rank": 31,
+        "ret_rank": 30
       },
       "dst_against": {
-        "pts": 223.6,
-        "rank": 29
+        "pts": 224.6,
+        "rank": 30
       }
     },
     {
@@ -728,14 +728,14 @@
         "IDP-DB": 492.9
       },
       "rank": {
-        "QB": 12,
-        "RB": 4,
-        "WR": 21,
+        "QB": 11,
+        "RB": 3,
+        "WR": 20,
         "TE": 5,
-        "K": 29,
-        "IDP-DL": 25,
-        "IDP-LB": 10,
-        "IDP-DB": 11
+        "K": 28,
+        "IDP-DL": 26,
+        "IDP-LB": 7,
+        "IDP-DB": 12
       },
       "levels": {
         "rb_ground": 189.2,
@@ -747,206 +747,206 @@
         "pr_yds": 16.8,
         "ret_yds": 105.8,
         "kr_rank": 25,
-        "ret_rank": 25
+        "ret_rank": 27
       },
       "dst_against": {
         "pts": 262.6,
-        "rank": 22
+        "rank": 20
       }
     },
     {
       "team": "MIA",
       "allowed": {
-        "QB": 219.5,
-        "RB": 273.9,
-        "WR": 240.2,
-        "TE": 93.7,
-        "K": 90.0,
-        "IDP-DL": 271.9,
-        "IDP-LB": 347.7,
-        "IDP-DB": 466.5
+        "QB": 226.1,
+        "RB": 276.9,
+        "WR": 249.6,
+        "TE": 88.0,
+        "K": 91.7,
+        "IDP-DL": 270.9,
+        "IDP-LB": 350.4,
+        "IDP-DB": 448.8
       },
       "rank": {
         "QB": 25,
         "RB": 2,
         "WR": 29,
-        "TE": 6,
-        "K": 11,
-        "IDP-DL": 10,
-        "IDP-LB": 29,
-        "IDP-DB": 22
+        "TE": 12,
+        "K": 8,
+        "IDP-DL": 8,
+        "IDP-LB": 28,
+        "IDP-DB": 26
       },
       "levels": {
-        "rb_ground": 164.5,
-        "rb_air": 53.4
+        "rb_ground": 168.3,
+        "rb_air": 55.1
       },
       "returns": {
-        "kr_yds": 72.3,
-        "kr_ret": 2.1,
-        "pr_yds": 19.2,
-        "ret_yds": 91.5,
+        "kr_yds": 67.5,
+        "kr_ret": 2.0,
+        "pr_yds": 20.2,
+        "ret_yds": 87.7,
         "kr_rank": 32,
         "ret_rank": 32
       },
       "dst_against": {
-        "pts": 267.3,
-        "rank": 20
+        "pts": 263.5,
+        "rank": 19
       }
     },
     {
       "team": "MIN",
       "allowed": {
-        "QB": 173.5,
-        "RB": 225.9,
-        "WR": 263.5,
-        "TE": 61.4,
-        "K": 60.2,
-        "IDP-DL": 276.5,
-        "IDP-LB": 326.8,
-        "IDP-DB": 438.3
+        "QB": 181.4,
+        "RB": 235.2,
+        "WR": 255.6,
+        "TE": 69.0,
+        "K": 57.8,
+        "IDP-DL": 268.1,
+        "IDP-LB": 335.0,
+        "IDP-DB": 450.9
       },
       "rank": {
-        "QB": 32,
-        "RB": 20,
-        "WR": 25,
-        "TE": 30,
-        "K": 25,
-        "IDP-DL": 8,
+        "QB": 31,
+        "RB": 18,
+        "WR": 26,
+        "TE": 27,
+        "K": 28,
+        "IDP-DL": 9,
         "IDP-LB": 31,
-        "IDP-DB": 28
+        "IDP-DB": 23
       },
       "levels": {
-        "rb_ground": 152.4,
-        "rb_air": 31.2
+        "rb_ground": 147.0,
+        "rb_air": 33.7
       },
       "returns": {
-        "kr_yds": 109.1,
-        "kr_ret": 4.3,
-        "pr_yds": 10.5,
-        "ret_yds": 119.6,
-        "kr_rank": 14,
-        "ret_rank": 19
+        "kr_yds": 113.7,
+        "kr_ret": 4.4,
+        "pr_yds": 9.7,
+        "ret_yds": 123.4,
+        "kr_rank": 11,
+        "ret_rank": 13
       },
       "dst_against": {
-        "pts": 272.8,
+        "pts": 272.2,
         "rank": 16
       }
     },
     {
       "team": "NE",
       "allowed": {
-        "QB": 244.5,
-        "RB": 243.5,
-        "WR": 321.9,
-        "TE": 55.8,
-        "K": 75.6,
-        "IDP-DL": 244.1,
-        "IDP-LB": 425.3,
-        "IDP-DB": 447.5
+        "QB": 250.1,
+        "RB": 238.1,
+        "WR": 314.8,
+        "TE": 60.5,
+        "K": 73.9,
+        "IDP-DL": 247.5,
+        "IDP-LB": 417.8,
+        "IDP-DB": 449.8
       },
       "rank": {
-        "QB": 15,
-        "RB": 11,
+        "QB": 13,
+        "RB": 12,
         "WR": 7,
-        "TE": 32,
-        "K": 19,
-        "IDP-DL": 17,
-        "IDP-LB": 6,
+        "TE": 31,
+        "K": 20,
+        "IDP-DL": 16,
+        "IDP-LB": 8,
         "IDP-DB": 25
       },
       "levels": {
-        "rb_ground": 149.8,
-        "rb_air": 50.0
+        "rb_ground": 145.8,
+        "rb_air": 48.2
       },
       "returns": {
-        "kr_yds": 104.2,
+        "kr_yds": 104.0,
         "kr_ret": 4.1,
-        "pr_yds": 10.0,
-        "ret_yds": 114.2,
-        "kr_rank": 19,
+        "pr_yds": 9.5,
+        "ret_yds": 113.5,
+        "kr_rank": 18,
         "ret_rank": 20
       },
       "dst_against": {
-        "pts": 273.1,
-        "rank": 14
+        "pts": 273.0,
+        "rank": 13
       }
     },
     {
       "team": "NO",
       "allowed": {
-        "QB": 257.0,
-        "RB": 242.6,
-        "WR": 286.5,
-        "TE": 91.7,
-        "K": 94.6,
-        "IDP-DL": 260.6,
-        "IDP-LB": 401.4,
-        "IDP-DB": 571.4
+        "QB": 263.1,
+        "RB": 238.2,
+        "WR": 304.1,
+        "TE": 86.5,
+        "K": 100.6,
+        "IDP-DL": 265.2,
+        "IDP-LB": 421.2,
+        "IDP-DB": 570.2
       },
       "rank": {
-        "QB": 9,
-        "RB": 12,
-        "WR": 17,
-        "TE": 9,
+        "QB": 6,
+        "RB": 11,
+        "WR": 13,
+        "TE": 14,
         "K": 6,
-        "IDP-DL": 12,
-        "IDP-LB": 16,
+        "IDP-DL": 11,
+        "IDP-LB": 6,
         "IDP-DB": 1
       },
       "levels": {
-        "rb_ground": 171.7,
-        "rb_air": 49.3
+        "rb_ground": 168.1,
+        "rb_air": 49.0
       },
       "returns": {
-        "kr_yds": 87.5,
+        "kr_yds": 88.8,
         "kr_ret": 3.5,
-        "pr_yds": 21.5,
-        "ret_yds": 109.0,
+        "pr_yds": 20.5,
+        "ret_yds": 109.3,
         "kr_rank": 26,
-        "ret_rank": 23
+        "ret_rank": 24
       },
       "dst_against": {
-        "pts": 303.0,
-        "rank": 7
+        "pts": 307.1,
+        "rank": 5
       }
     },
     {
       "team": "NYG",
       "allowed": {
-        "QB": 223.7,
-        "RB": 207.2,
-        "WR": 303.4,
-        "TE": 80.6,
-        "K": 71.6,
-        "IDP-DL": 287.4,
-        "IDP-LB": 407.3,
-        "IDP-DB": 511.5
+        "QB": 234.7,
+        "RB": 216.7,
+        "WR": 305.9,
+        "TE": 87.9,
+        "K": 70.9,
+        "IDP-DL": 280.1,
+        "IDP-LB": 397.1,
+        "IDP-DB": 508.4
       },
       "rank": {
-        "QB": 23,
-        "RB": 28,
-        "WR": 12,
-        "TE": 16,
-        "K": 21,
-        "IDP-DL": 4,
-        "IDP-LB": 14,
+        "QB": 18,
+        "RB": 24,
+        "WR": 11,
+        "TE": 13,
+        "K": 22,
+        "IDP-DL": 6,
+        "IDP-LB": 16,
         "IDP-DB": 7
       },
       "levels": {
-        "rb_ground": 137.8,
-        "rb_air": 36.5
+        "rb_ground": 140.2,
+        "rb_air": 39.4
       },
       "returns": {
-        "kr_yds": 115.2,
-        "kr_ret": 4.7,
-        "pr_yds": 25.6,
-        "ret_yds": 140.8,
+        "kr_yds": 114.6,
+        "kr_ret": 4.8,
+        "pr_yds": 24.1,
+        "ret_yds": 138.7,
         "kr_rank": 10,
         "ret_rank": 6
       },
       "dst_against": {
-        "pts": 304.2,
-        "rank": 5
+        "pts": 299.8,
+        "rank": 7
       }
     },
     {
@@ -962,14 +962,14 @@
         "IDP-DB": 447.4
       },
       "rank": {
-        "QB": 22,
-        "RB": 5,
-        "WR": 31,
-        "TE": 11,
+        "QB": 26,
+        "RB": 4,
+        "WR": 30,
+        "TE": 8,
         "K": 31,
-        "IDP-DL": 16,
-        "IDP-LB": 15,
-        "IDP-DB": 26
+        "IDP-DL": 18,
+        "IDP-LB": 14,
+        "IDP-DB": 28
       },
       "levels": {
         "rb_ground": 170.3,
@@ -980,284 +980,284 @@
         "kr_ret": 4.1,
         "pr_yds": 14.4,
         "ret_yds": 121.2,
-        "kr_rank": 16,
-        "ret_rank": 17
+        "kr_rank": 15,
+        "ret_rank": 15
       },
       "dst_against": {
         "pts": 272.9,
-        "rank": 15
+        "rank": 14
       }
     },
     {
       "team": "PHI",
       "allowed": {
-        "QB": 269.7,
-        "RB": 229.8,
-        "WR": 325.2,
-        "TE": 66.5,
-        "K": 106.5,
-        "IDP-DL": 228.6,
-        "IDP-LB": 393.7,
-        "IDP-DB": 471.5
+        "QB": 272.6,
+        "RB": 235.7,
+        "WR": 336.8,
+        "TE": 68.8,
+        "K": 111.1,
+        "IDP-DL": 219.6,
+        "IDP-LB": 391.7,
+        "IDP-DB": 466.8
       },
       "rank": {
         "QB": 4,
         "RB": 17,
-        "WR": 5,
-        "TE": 29,
-        "K": 2,
-        "IDP-DL": 24,
+        "WR": 3,
+        "TE": 28,
+        "K": 1,
+        "IDP-DL": 27,
         "IDP-LB": 18,
-        "IDP-DB": 20
+        "IDP-DB": 19
       },
       "levels": {
-        "rb_ground": 161.2,
-        "rb_air": 26.9
+        "rb_ground": 169.5,
+        "rb_air": 25.3
       },
       "returns": {
-        "kr_yds": 77.4,
-        "kr_ret": 3.1,
-        "pr_yds": 29.1,
-        "ret_yds": 106.5,
-        "kr_rank": 31,
-        "ret_rank": 24
+        "kr_yds": 81.7,
+        "kr_ret": 3.3,
+        "pr_yds": 28.5,
+        "ret_yds": 110.2,
+        "kr_rank": 30,
+        "ret_rank": 23
       },
       "dst_against": {
-        "pts": 303.9,
+        "pts": 300.5,
         "rank": 6
       }
     },
     {
       "team": "PIT",
       "allowed": {
-        "QB": 227.1,
-        "RB": 228.7,
-        "WR": 285.2,
-        "TE": 70.0,
-        "K": 108.8,
-        "IDP-DL": 280.5,
-        "IDP-LB": 361.6,
-        "IDP-DB": 476.9
+        "QB": 227.2,
+        "RB": 222.2,
+        "WR": 281.8,
+        "TE": 69.7,
+        "K": 103.2,
+        "IDP-DL": 283.3,
+        "IDP-LB": 346.1,
+        "IDP-DB": 475.1
       },
       "rank": {
-        "QB": 21,
-        "RB": 18,
-        "WR": 18,
+        "QB": 24,
+        "RB": 21,
+        "WR": 19,
         "TE": 26,
-        "K": 1,
-        "IDP-DL": 7,
-        "IDP-LB": 23,
-        "IDP-DB": 17
+        "K": 5,
+        "IDP-DL": 5,
+        "IDP-LB": 30,
+        "IDP-DB": 18
       },
       "levels": {
-        "rb_ground": 116.6,
-        "rb_air": 62.2
+        "rb_ground": 115.0,
+        "rb_air": 61.5
       },
       "returns": {
-        "kr_yds": 112.5,
-        "kr_ret": 4.2,
-        "pr_yds": 17.5,
-        "ret_yds": 130.0,
-        "kr_rank": 13,
-        "ret_rank": 10
+        "kr_yds": 103.1,
+        "kr_ret": 3.8,
+        "pr_yds": 16.0,
+        "ret_yds": 119.1,
+        "kr_rank": 20,
+        "ret_rank": 19
       },
       "dst_against": {
-        "pts": 271.1,
-        "rank": 18
+        "pts": 256.3,
+        "rank": 25
       }
     },
     {
       "team": "SEA",
       "allowed": {
-        "QB": 174.8,
-        "RB": 203.1,
-        "WR": 196.9,
-        "TE": 73.5,
-        "K": 68.1,
-        "IDP-DL": 294.7,
-        "IDP-LB": 410.4,
-        "IDP-DB": 477.5
+        "QB": 171.8,
+        "RB": 199.2,
+        "WR": 208.4,
+        "TE": 74.3,
+        "K": 65.2,
+        "IDP-DL": 293.1,
+        "IDP-LB": 413.2,
+        "IDP-DB": 459.8
       },
       "rank": {
-        "QB": 31,
-        "RB": 30,
+        "QB": 32,
+        "RB": 31,
         "WR": 32,
-        "TE": 24,
+        "TE": 22,
         "K": 23,
         "IDP-DL": 2,
-        "IDP-LB": 13,
-        "IDP-DB": 16
+        "IDP-LB": 10,
+        "IDP-DB": 22
       },
       "levels": {
-        "rb_ground": 110.5,
-        "rb_air": 42.2
+        "rb_ground": 108.5,
+        "rb_air": 40.5
       },
       "returns": {
-        "kr_yds": 99.4,
-        "kr_ret": 3.6,
-        "pr_yds": 3.5,
-        "ret_yds": 102.9,
-        "kr_rank": 22,
-        "ret_rank": 27
+        "kr_yds": 105.3,
+        "kr_ret": 3.9,
+        "pr_yds": 3.2,
+        "ret_yds": 108.5,
+        "kr_rank": 16,
+        "ret_rank": 25
       },
       "dst_against": {
-        "pts": 279.8,
-        "rank": 11
+        "pts": 272.7,
+        "rank": 15
       }
     },
     {
       "team": "SF",
       "allowed": {
-        "QB": 231.7,
-        "RB": 211.8,
-        "WR": 302.0,
-        "TE": 75.6,
-        "K": 88.2,
-        "IDP-DL": 218.2,
-        "IDP-LB": 389.9,
-        "IDP-DB": 418.9
+        "QB": 229.8,
+        "RB": 205.7,
+        "WR": 305.2,
+        "TE": 82.7,
+        "K": 83.8,
+        "IDP-DL": 214.6,
+        "IDP-LB": 385.8,
+        "IDP-DB": 436.8
       },
       "rank": {
-        "QB": 19,
-        "RB": 27,
-        "WR": 13,
-        "TE": 20,
-        "K": 13,
-        "IDP-DL": 26,
-        "IDP-LB": 19,
-        "IDP-DB": 31
+        "QB": 20,
+        "RB": 29,
+        "WR": 12,
+        "TE": 16,
+        "K": 16,
+        "IDP-DL": 28,
+        "IDP-LB": 20,
+        "IDP-DB": 30
       },
       "levels": {
-        "rb_ground": 113.7,
-        "rb_air": 52.5
+        "rb_ground": 111.1,
+        "rb_air": 51.0
       },
       "returns": {
-        "kr_yds": 126.2,
-        "kr_ret": 4.7,
-        "pr_yds": 10.0,
-        "ret_yds": 136.2,
-        "kr_rank": 6,
-        "ret_rank": 9
+        "kr_yds": 131.5,
+        "kr_ret": 4.9,
+        "pr_yds": 10.7,
+        "ret_yds": 142.2,
+        "kr_rank": 3,
+        "ret_rank": 4
       },
       "dst_against": {
-        "pts": 230.0,
-        "rank": 28
+        "pts": 237.8,
+        "rank": 27
       }
     },
     {
       "team": "TB",
       "allowed": {
-        "QB": 214.5,
-        "RB": 220.3,
-        "WR": 294.2,
-        "TE": 90.5,
-        "K": 87.2,
-        "IDP-DL": 261.8,
-        "IDP-LB": 435.5,
-        "IDP-DB": 508.4
+        "QB": 208.3,
+        "RB": 212.8,
+        "WR": 289.6,
+        "TE": 89.7,
+        "K": 93.8,
+        "IDP-DL": 249.2,
+        "IDP-LB": 433.0,
+        "IDP-DB": 520.6
       },
       "rank": {
         "QB": 27,
-        "RB": 25,
-        "WR": 15,
+        "RB": 27,
+        "WR": 18,
         "TE": 10,
-        "K": 14,
-        "IDP-DL": 11,
-        "IDP-LB": 3,
-        "IDP-DB": 8
+        "K": 7,
+        "IDP-DL": 14,
+        "IDP-LB": 5,
+        "IDP-DB": 4
       },
       "levels": {
-        "rb_ground": 127.3,
-        "rb_air": 38.1
+        "rb_ground": 123.8,
+        "rb_air": 35.8
       },
       "returns": {
-        "kr_yds": 121.1,
-        "kr_ret": 4.8,
-        "pr_yds": 18.6,
-        "ret_yds": 139.7,
-        "kr_rank": 7,
-        "ret_rank": 7
+        "kr_yds": 116.6,
+        "kr_ret": 4.7,
+        "pr_yds": 17.1,
+        "ret_yds": 133.7,
+        "kr_rank": 8,
+        "ret_rank": 10
       },
       "dst_against": {
-        "pts": 339.3,
+        "pts": 324.8,
         "rank": 2
       }
     },
     {
       "team": "TEN",
       "allowed": {
-        "QB": 295.4,
-        "RB": 224.2,
-        "WR": 374.1,
-        "TE": 75.3,
-        "K": 104.4,
-        "IDP-DL": 256.6,
-        "IDP-LB": 360.5,
-        "IDP-DB": 462.5
+        "QB": 294.9,
+        "RB": 224.5,
+        "WR": 360.0,
+        "TE": 74.8,
+        "K": 103.9,
+        "IDP-DL": 259.0,
+        "IDP-LB": 359.6,
+        "IDP-DB": 463.2
       },
       "rank": {
         "QB": 1,
-        "RB": 21,
+        "RB": 20,
         "WR": 1,
         "TE": 21,
         "K": 4,
-        "IDP-DL": 13,
-        "IDP-LB": 26,
-        "IDP-DB": 24
+        "IDP-DL": 12,
+        "IDP-LB": 25,
+        "IDP-DB": 21
       },
       "levels": {
-        "rb_ground": 157.5,
-        "rb_air": 43.7
+        "rb_ground": 152.0,
+        "rb_air": 43.3
       },
       "returns": {
-        "kr_yds": 80.8,
+        "kr_yds": 82.2,
         "kr_ret": 3.3,
-        "pr_yds": 15.2,
-        "ret_yds": 96.0,
+        "pr_yds": 14.4,
+        "ret_yds": 96.6,
         "kr_rank": 29,
         "ret_rank": 31
       },
       "dst_against": {
-        "pts": 247.0,
+        "pts": 239.1,
         "rank": 26
       }
     },
     {
       "team": "WAS",
       "allowed": {
-        "QB": 253.6,
-        "RB": 231.2,
-        "WR": 267.3,
-        "TE": 122.2,
-        "K": 74.1,
-        "IDP-DL": 239.1,
-        "IDP-LB": 419.1,
-        "IDP-DB": 412.8
+        "QB": 259.2,
+        "RB": 236.4,
+        "WR": 272.7,
+        "TE": 114.6,
+        "K": 73.2,
+        "IDP-DL": 251.2,
+        "IDP-LB": 407.5,
+        "IDP-DB": 400.9
       },
       "rank": {
-        "QB": 11,
-        "RB": 16,
-        "WR": 23,
+        "QB": 9,
+        "RB": 14,
+        "WR": 21,
         "TE": 1,
-        "K": 20,
-        "IDP-DL": 19,
-        "IDP-LB": 9,
+        "K": 21,
+        "IDP-DL": 13,
+        "IDP-LB": 13,
         "IDP-DB": 32
       },
       "levels": {
-        "rb_ground": 128.9,
-        "rb_air": 51.4
+        "rb_ground": 132.9,
+        "rb_air": 47.3
       },
       "returns": {
-        "kr_yds": 116.4,
-        "kr_ret": 4.4,
-        "pr_yds": 13.5,
-        "ret_yds": 129.9,
+        "kr_yds": 115.3,
+        "kr_ret": 4.3,
+        "pr_yds": 12.3,
+        "ret_yds": 127.6,
         "kr_rank": 9,
         "ret_rank": 11
       },
       "dst_against": {
-        "pts": 261.9,
+        "pts": 259.5,
         "rank": 23
       }
     }
